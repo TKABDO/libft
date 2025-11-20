@@ -6,7 +6,7 @@
 /*   By: aelmounj <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/19 20:09:25 by aelmounj          #+#    #+#             */
-/*   Updated: 2025/11/20 10:06:08 by aelmounj         ###   ########.fr       */
+/*   Updated: 2025/11/20 11:01:20 by aelmounj         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@
 # include <limits.h>
 # include <unistd.h>
 # include <stdint.h>
+# include <stddef.h>
 
 int		ft_atoi(const char *str);
 void	ft_bzero(void *s, size_t n);
